@@ -2,7 +2,7 @@
 Contributors: svenl77, konradS, buddyforms, themekraft, gfirem
 Tags: BuddyForms, Ultimate Member, forms, form, custom form, custom forms, form administration, form builder, form creation, form creator, form manager, forms, forms builder, forms creation, forms creator, forms manager
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 License: GPLv2 or later
 Requires PHP: 7.4
 Stable tag: 1.3.21
