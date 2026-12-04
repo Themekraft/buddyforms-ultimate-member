@@ -108,6 +108,7 @@ function buddyforms_um_profile_tabs( $tabs ) {
 //
 function buddyforms_um_profile_tabs_content( $subnav_defalt ) {
 	global $bf_um_tabs;
+	// phpcs:disable WordPress.Security.NonceVerification.Recommended -- read-only profile tab/subnav/page params that choose what to display; form submissions are verified by BuddyForms.
 
 	if ( ! isset( $_GET['profiletab'] ) ) {
 		return;
@@ -162,6 +163,7 @@ function buddyforms_um_profile_tabs_content( $subnav_defalt ) {
 
 			buddyforms_create_edit_form( $args );
 		}
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
 	}
 }
 
